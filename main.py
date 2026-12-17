@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "Formula: Quick idea for [company]? Example: Quick idea for Acme?"
+LINE = "Formula: [Number] [result] for [team] without [cost they fear]? Example: 14 extra demos for your SDR team without another hire?"
 
 
 def main() -> None:
